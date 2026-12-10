@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: "worlds.github.io/quartz"
+  baseUrl: "whatever223.github.io/Worlds"
   ignorePatterns:
     - private
     - templates
