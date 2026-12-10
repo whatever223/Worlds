@@ -1,0 +1,1 @@
+This world takes place in a world where monsters exist alongside humans but not only are they their own species but each have a unique twist on the stereotypical monsters. Some of the species include the [[Sanghara]],  [[Feralis]],  [[Neredians]],  [[Etherai]],  [[Draykyns]] and others. 

@@ -1,0 +1,1 @@
+Cone Snails are wild snails that are highly venomous. Due to their high levels of venom they are considered extremely dangerous and are to be avoided at all costs. However, they are also very valuable on the [[Black Pool]] as their venom is harvested and sold as weapons, something that is highly illegal. 

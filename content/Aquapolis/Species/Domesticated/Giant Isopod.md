@@ -1,0 +1,1 @@
+Giant Isopods are a common creature found throughout the ocean. They are usually found nearby trash areas helping to decompose and break down any decaying matter which helps prevent disease. Some even keep them as pets. 

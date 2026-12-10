@@ -1,0 +1,2 @@
+Whales are commonly used as either mass transportation of resources or other species. While there is newer and much faster technology, whales are still able to keep up due to not relying on fuel, cultural reasons, and less maintenance cost. Calves are usually raised in the [[Daylight Zone]] and are trained at a young age to carry things on their back or underside. When a whale is ready, they are assigned a Whale Rider to help steer them.  
+#domesticatedwildlife

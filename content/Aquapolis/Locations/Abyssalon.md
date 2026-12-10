@@ -1,0 +1,2 @@
+Abyssalon is an ancient city located in the depths of the [[Abyss Zone]]. While It hasn’t been fully explored yet due to the crushing pressure of the Abyss Zone, it’s been an interesting area of study and research. It’s believed that an ancient species, known as the [[Abyssians]], inhabited Abyssalon. While most believe that they went extinct centuries ago, some claim that they’ve seen traces of them around. 
+#locations 

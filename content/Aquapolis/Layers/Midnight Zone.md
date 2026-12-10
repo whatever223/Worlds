@@ -1,0 +1,2 @@
+The midnight zone is the third layer of the ocean. it's where most industrial activity happens such as mining, manufacturing and power generation happen. Very few species originate from this area. Due to its somewhat low profile nature and lack of government oversight, it’s also home to many black markets including the [[Black Pool]], a massive underground black market organization run by the [[Shell Syndicate]]. 
+#zones 

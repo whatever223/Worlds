@@ -1,0 +1,1 @@
+The Black Pool is a massive black market located in the [[Midnight Zone]] run by the [[Shell Syndicate]]. Most common things sold there are rare items, scrap metal, and trafficking of animals and other goods. Due to the Midnight Zone’s lack of actual government control, it’s hard to shut down 

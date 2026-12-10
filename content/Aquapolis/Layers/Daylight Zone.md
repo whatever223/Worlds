@@ -1,0 +1,2 @@
+The Daylight Zone is the first layer of the ocean. Due to its sunny nature, it’s mostly used for farming purposes, such as kelp and other plants and animals that are used either as food or pets. Due to its proximity to the surface however, it's very vulnerable to sea storms. To prevent the storm from damaging crops, specialized 
+#zones

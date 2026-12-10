@@ -1,0 +1,2 @@
+The Abyss is the fourth and final layer of the ocean. Due to its mostly unknown nature and crushing pressure, this zone is entirely forbidden to most races and is sealed off in most places. However, a rare mineral known as [[Abyssalite]] can be found there. There have also been numerous reports of ruins that lie within the abyss, quite possibly an ancient civilization which has come to be known as [[Abyssalon]]. Some also believe that a god lies deep within the abyss, called [[Nadyr]], also known as The Primordial Abyss.
+#zones

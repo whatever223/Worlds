@@ -1,0 +1,2 @@
+Most weaponry consists of swords and spears but long range weapons are common. A typical rifle can fire high velocity water blasts that can pierce through many types of materials. However there are unique weapons like sonic rifles that utilize sound waves, which are used against targets that rely on echolocation. Torpedos are also common weapons. 
+#technology

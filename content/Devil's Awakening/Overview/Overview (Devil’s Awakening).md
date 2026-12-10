@@ -1,0 +1,1 @@
+Devil's Awakening takes place in a world where [[Demons]] exist and invaded different worlds and dimensions to harvest souls for their power. However, one particular world has found a way to fight back against the demons; creating genetically modified half demons. 

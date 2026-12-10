@@ -1,0 +1,2 @@
+Nadyr is believed to be a god that resides in the [[Abyss Zone]] and is the progenitor of all life. Many worship them and give praise to them. However not all believe in Nadyr and there has been evidence for and against their existence. Some believe that proof of the existence of Nadyr lies in the ruins of [[Abyssalon]]. Some even believe that Nadyr isn’t a singular being but rather is all around them in the form of the ocean itself, explaining its movements and currents. 
+#characters

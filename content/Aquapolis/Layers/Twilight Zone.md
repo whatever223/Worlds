@@ -1,0 +1,2 @@
+The Twilight Zone is the second layer of the ocean and the most populated layer and the location of most major cities. It’s also the location of [[Aquapolis]], the capital city of the ocean and the center of the Delphari Empire. 
+#zones

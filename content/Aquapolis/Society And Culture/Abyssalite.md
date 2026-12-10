@@ -1,0 +1,2 @@
+Abyssalite is a rare mineral located in the [[Abyss Zone]]. Since it's discovery, it's been highly sought after due to its ability to withstand extreme depths which is useful for building and withstanding any extreme water damage. However it's very difficult to harvest due to the Abyss Zone's crushing depths, complete darkness, and general unknown surroundings.
+#minerals
