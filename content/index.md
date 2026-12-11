@@ -10,8 +10,6 @@ This is a collection of all my different worldbuilding and story ideas I've made
 
 
 
-\## Start here
-
 \- \[\[Aquapolis]]
 
 \- \[\[Devil's Awakening]]
