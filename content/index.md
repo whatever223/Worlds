@@ -1,8 +1,8 @@
-\---
+---
 
 title: Worldbuilding Ideas
 
-\---
+---
 
 
 
@@ -10,7 +10,13 @@ This is a collection of all my different worldbuilding and story ideas I've made
 
 
 
-\- \[\[Aquapolis]]
+## Start here
 
-\- \[\[Devil's Awakening]]
+
+
+- \[\[Aquapolis]]
+
+- \[\[Devil's Awakening]]
+
+
 
