@@ -1,5 +1,3 @@
-markdown
-
 \---
 
 title: Worldbuilding Ideas
