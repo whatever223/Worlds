@@ -1,0 +1,13 @@
+**Name Origins and Pronunciations**
+- Kalysa’s name originates from “kalis” which is a type of sword 
+- Kura’s name is pronounced “cure-ah” and it originates from the Japanese word “kurai” which means dark
+- Kaga’s name originates from the Japanese world “kagaya” which means shine
+- Rayden’s name is pronounced as “rai-den” 
+- Razan’s name is pronounced “rah-zaun” and it’s “nazar” backwards which is the Arabic word for “sight” or “gaze”
+- Yubia's name originates from the Japanese word “yubiwa” which means rings 
+- Urak’s name is pronounced “ooh-rak” and it’s the Japanese word “Karu” backwards which means hunt (depending on context or something)
+- Shoza’s name is derived from the Japanese word “shokan suru” which means “summon”
+- Jenazya’s name is pronounced “Jen-ah-zai-uh” and it comes from the Japanese word “jenosaido” which means genocide 
+- Uzuma’s name is derived from the Japanese word “uzumaki” which means spiral
+- Lance’s last name is pronounced like “veil”
+- Kane’s last name, Riven, means “split” or “torn apart”
