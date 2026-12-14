@@ -18,11 +18,11 @@ Rayden prefers to overwhelm his opponents with speed and rapid attacks. His ligh
 
 **RELATIONSHIPS**
 
-- [[Kalysa Axton | Kalysa]]: Calls her ‘“kiddo” and “newbie” but in a friendly way as he understands she’s still stage 1
-- [[Mystra Sylven | Mystra]]: Thinks she’s a bit of a spoiled rich kid and way too nonchalant but ultimately respects her
-- [[Cole Embers | Cole]]:  Sees him as a friendly rival and someone who he can train against
-- [[Kura Lumenhart | Kura]]:  Sees her as an annoying yet lovable younger sister
-- [[Kaga Lumenhart | Kaga]]: Tries to gently push her to become stronger but respects her boundaries 
-- [[Kane Riven | Kane]]:  Sees him as someone who is definitely strong but needs to learn to separate his past from now
-- [[Jack Riven (Nejavrick)| Jack]]: Sees him as a delusional man who couldn’t handle being second best to Rayden’s grandfather, Avarius and decided to betray everyone and therefore does not respect him
-- [[Avarius Blaze | Avarius]]:  Despite having never met him yet, Rayden looks up to his grandfather as a personal motivator
+- [[Kalysa Axton |Kalysa]]: Calls her ‘“kiddo” and “newbie” but in a friendly way as he understands she’s still stage 1
+- [[Mystra Sylven |Mystra]]: Thinks she’s a bit of a spoiled rich kid and way too nonchalant but ultimately respects her
+- [[Cole Embers |Cole]]:  Sees him as a friendly rival and someone who he can train against
+- [[Kura Lumenhart |Kura]]:  Sees her as an annoying yet lovable younger sister
+- [[Kaga Lumenhart |Kaga]]: Tries to gently push her to become stronger but respects her boundaries 
+- [[Kane Riven |Kane]]:  Sees him as someone who is definitely strong but needs to learn to separate his past from now
+- [[Jack Riven (Nejavrick)|Jack]]: Sees him as a delusional man who couldn’t handle being second best to Rayden’s grandfather, Avarius and decided to betray everyone and therefore does not respect him
+- [[Avarius Blaze |Avarius]]:  Despite having never met him yet, Rayden looks up to his grandfather as a personal motivator

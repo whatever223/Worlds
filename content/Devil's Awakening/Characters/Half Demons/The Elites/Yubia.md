@@ -23,7 +23,7 @@ The energy rings she creates can be used in a variety of ways including thrown l
 
 **RELATIONSHIPS**
 
-- [[Vivian Caldwell | Vivian]]: Yubia greatly appreciates Vivian for basically curing her and giving her life back and is very loyal to her not realizing that Vivian doesn’t truly care about her 
+- [[Vivian Caldwell |Vivian]]: Yubia greatly appreciates Vivian for basically curing her and giving her life back and is very loyal to her not realizing that Vivian doesn’t truly care about her 
 - [[Sorren]]: Views him as a fellow Elite and gets along ok with him 
 - [[Shoza]]: Doesn’t understand his lack of loyalty to Vivian because she doesn’t know that Shoza doesn’t care about Vivian or her goals and only signed up for his own goals
 

@@ -12,7 +12,7 @@ Cylesta Sylven is currently the head matriarch of the Sylven family, Mystra’s 
 
 **RELATIONSHIPS**
 
-- [[Mystra Sylven | Mystra]]: Despite her strict nature Cylesta loves her daughter very much and is doing her best to raise her as the future matriarch 
-- [[James Sylven | James]]: Never truly cared about him and after his mistreatment of the staff and Mystra angrily told him to get lost and never come back 
+- [[Mystra Sylven |Mystra]]: Despite her strict nature Cylesta loves her daughter very much and is doing her best to raise her as the future matriarch 
+- [[James Sylven |James]]: Never truly cared about him and after his mistreatment of the staff and Mystra angrily told him to get lost and never come back 
 - [[Saphyra]]: Initially skeptical of her as she was a demon but after Saphyra proved herself to not be hostile Cylesta now trusts her 
-- [[Vivian Caldwell | Vivian]]: While the two have never met, Cylesta hates Vivian for not only killing her mother but the fact that Vivian has no idea that Cylesta exists and fears that one day she might find her and kill her or worse
+- [[Vivian Caldwell |Vivian]]: While the two have never met, Cylesta hates Vivian for not only killing her mother but the fact that Vivian has no idea that Cylesta exists and fears that one day she might find her and kill her or worse

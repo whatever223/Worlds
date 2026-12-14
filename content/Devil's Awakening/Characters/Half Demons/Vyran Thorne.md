@@ -24,4 +24,4 @@ He can even control the acid in people’s bodies and melt nearby objects to cre
 
 
 **RELATIONSHIPS**
-- [[Cole Embers | Cole]]: Wants to kill him to prove his superiority and that he’s better than him, not understanding that Cole is not only completely uninterested in him but it’s a proven fact that Cole is a superior fighter than he is and Vyran just has a massive ego and can’t cope with it
+- [[Cole Embers |Cole]]: Wants to kill him to prove his superiority and that he’s better than him, not understanding that Cole is not only completely uninterested in him but it’s a proven fact that Cole is a superior fighter than he is and Vyran just has a massive ego and can’t cope with it

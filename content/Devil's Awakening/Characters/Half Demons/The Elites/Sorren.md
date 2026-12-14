@@ -21,6 +21,6 @@ Sorren's ability to shapeshift his body makes him like a combat jackknife, being
 
 **RELATIONSHIPS**
 
-- [[Vivian Caldwell | Vivian]]: While not as loyal as Yubia, Sorren is loyal to Vivian as she is the sole reason he isn’t behind bars though she does hold that over his head and he occasionally questions her true motives 
+- [[Vivian Caldwell |Vivian]]: While not as loyal as Yubia, Sorren is loyal to Vivian as she is the sole reason he isn’t behind bars though she does hold that over his head and he occasionally questions her true motives 
 - [[Yubia]]: Sees her as as someone who is loyal but also a bit naive as she might not fully realize what she’s gotten herself into 
 - [[Shoza]]: Sees him as selfish and disrespectful and someone who doesn’t care about anyone but himself constantly telling him that Vivian is the only reason he’s still alive

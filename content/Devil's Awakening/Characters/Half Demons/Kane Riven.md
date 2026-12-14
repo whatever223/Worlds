@@ -19,13 +19,14 @@ Kane having powers at all is a surprise due to his fathers demon powers being re
 
 **RELATIONSHIPS**
 
-- [[Kalysa Axton | Kalysa]]: They don’t really interact much but respect each other
-- [[Mystra Sylven | Mystra]]: initially finds her flirtatious and nonchalant nature confusing
-- [[Cole Embers | Cole]]:  Respects him as he’s the first person to realize that he’s not truly a bad person
-- [[Rayden Blaze | Rayden]]: Initially finds him annoying due to his constant need to prove himself but slowly understands why and despite his grandfather, Avarius, being the reason for Jack’s betrayal, Kane doesn’t hate Rayden as it’s not his fault
-- [[Kura Lumenhart | Kura]]: Initially confused as to why she’s nice to him despite what he’s done but eventually warms up.
-- [[Kaga Lumenhart | Kaga]]: They don’t really interact much but respect each other
-- [[Iris & Razan | Iris]]: Protective of her as he knows what it’s like to be ostracized and hunted
-- [[Iris & Razan | Razan]]: Initially annoyed by his racism and abrasive personality but eventually learns to tune it out 
-- [[Jack Riven (Nejavrick) | Jack]]: Initially unaware of his existence but then despises his grandfather for not only betraying humanity but for being the sole cause of all of his suffering
+- [[Kalysa Axton |Kalysa]]: They don’t really interact much but respect each other
+- [[Mystra Sylven |Mystra]]: initially finds her flirtatious and nonchalant nature confusing
+- [[Cole Embers |Cole]]:  Respects him as he’s the first person to realize that he’s not truly a bad person
+- [[Rayden Blaze |Rayden]]: Initially finds him annoying due to his constant need to prove himself but slowly understands why and despite his grandfather, Avarius, being the reason for Jack’s betrayal, Kane doesn’t hate Rayden as it’s not his fault
+- [[Kura Lumenhart |Kura]]: Initially confused as to why she’s nice to him despite what he’s done but eventually warms up.
+- [[Kaga Lumenhart |Kaga]]: They don’t really interact much but respect each other
+- [[Iris & Razan |Iris]]: Protective of her as he knows what it’s like to be ostracized and hunted
+- [[Iris & Razan |Razan]]: Initially annoyed by his racism and abrasive personality but eventually learns to tune it out 
+- [[Jack Riven (Nejavrick) |Jack]]: Initially unaware of his existence but then despises his grandfather for not only betraying humanity but for being the sole cause of all of his suffering
 - [[Shoza]]: dislikes him due to him reminding Kane of his grandfather
+- [[Saphyra]]: initially wary of her as she is a demon, but after she tells her story, he comes to realize that being born a certain way does not mean you're stuck like that forever

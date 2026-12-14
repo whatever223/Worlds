@@ -19,8 +19,8 @@ Shoza’s powers allow him to summon demonic familiars made of pure energy and h
 
  **RELATIONSHIPS
 
-- [[Vivian Caldwell | Vivian]]: Has zero loyalty to her and only signed up for his own goals and only follows her orders because he’s forced to but plans to find a way to remove the chip she implanted in him so he can leave 
+- [[Vivian Caldwell |Vivian]]: Has zero loyalty to her and only signed up for his own goals and only follows her orders because he’s forced to but plans to find a way to remove the chip she implanted in him so he can leave 
 - [[Yubia]]:  Sees her as an annoying and naive girl and tends to dismiss her 
 - [[Sorren]]: They really don’t get along well due to Shoza's lack of loyalty and selfishness and the two constantly argue 
-- [[Jack Riven (Nejavrick) | Jack]]: Shoza is one of the VERY (heavy emphasis on very) few people who look up to Jack Riven as he sees him as someone who has defied being human and embraced the more powerful side of demons which ironically Shoza doesn’t know the true meaning behind Jack's betrayal of humanity stems purely from jealousy and insecurity 
-- [[Kane Riven | Kane]]: Sees him as “wasted potential” and someone who could have been strong like his grandfather not understanding that Kane not only absolutely despises his grandfather and completely separated himself from him but he is the sole reason for all of Kane’s suffering in his life
+- [[Jack Riven (Nejavrick) |Jack]]: Shoza is one of the VERY (heavy emphasis on very) few people who look up to Jack Riven as he sees him as someone who has defied being human and embraced the more powerful side of demons which ironically Shoza doesn’t know the true meaning behind Jack's betrayal of humanity stems purely from jealousy and insecurity 
+- [[Kane Riven |Kane]]: Sees him as “wasted potential” and someone who could have been strong like his grandfather not understanding that Kane not only absolutely despises his grandfather and completely separated himself from him but he is the sole reason for all of Kane’s suffering in his life

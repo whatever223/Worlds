@@ -1,0 +1,2 @@
+Aquapolis is the main city of the ocean, located in the center of the [[Twilight Zone]]. It's also the heart of the [[Delphari Empire]]. It’s the most populated city in the ocean, with multiple species interacting with each other. 
+#locations

@@ -17,12 +17,12 @@ Despite his powers being inherently destructive, Cole is mostly a defensive figh
 
 **RELATIONSHIPS**
 
-- [[Kalysa Axton | Kalysa]]: Sees her as someone who has a lot of potential but also has a lot to learn
-- [[Mystra Sylven | Mystra]]: They might not interact much but respects her as her mother is the founder of The Refuge
-- [[Rayden Blaze | Rayden]]: Sees him as someone who wants to be strong but lacks discipline 
-- [[Kura Lumenhart | Kura]]: Appreciates her positivity even if its a bit much
-- [[Kaga Lumenhart | Kaga]]: Sees her as someone who could be powerful if she just opened up some more
-- [[Kane Riven | Kane]]: Sees him as someone who doesn’t hate people just someone who’s been hurt too many times 
-- [[Vyran Thorne | Vyran]]: Sees him as someone who has a massive ego and can’t cope with anyone who’s better than him
+- [[Kalysa Axton |Kalysa]]: Sees her as someone who has a lot of potential but also has a lot to learn
+- [[Mystra Sylven |Mystra]]: They might not interact much but respects her as her mother is the founder of The Refuge
+- [[Rayden Blaze |Rayden]]: Sees him as someone who wants to be strong but lacks discipline 
+- [[Kura Lumenhart |Kura]]: Appreciates her positivity even if its a bit much
+- [[Kaga Lumenhart |Kaga]]: Sees her as someone who could be powerful if she just opened up some more
+- [[Kane Riven |Kane]]: Sees him as someone who doesn’t hate people just someone who’s been hurt too many times 
+- [[Vyran Thorne |Vyran]]: Sees him as someone who has a massive ego and can’t cope with anyone who’s better than him
 
 

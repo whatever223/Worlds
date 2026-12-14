@@ -13,3 +13,14 @@ Quiet, reserved, shy, unconfident
 
 **Powers:**
 Kaga’s reclusive nature makes her hesitant to fight, but if necessary she will push herself to help out. Her light manipulation is perfect for blinding and disorienting her enemies. She can bend and refract light to create false images to trick opponents or create laser beams of light and because light travels very fast her attacks can be very difficult to dodge.
+
+****
+
+**RELATIONSHIPS**
+
+- [[Kalysa Axton |Kalysa]]: They might not interact much but sees her as someone who’s trying to learn how  her powers function
+- [[Cole Embers |Cole]]: Sees him as someone who helps guide others to being better and respects him for it
+- [[Mystra Sylven |Mystra]]: Appreciates her and her mother for having a place for her to stay 
+- [[Rayden Blaze |Rayden]]: Finds his impulsive, thrill seeking nature a bit overbearing but understands that he just wants to be strong
+- [[Kura Lumenhart |Kura]]: Cares about her even if she doesn’t show it and understands that she just wants to help her be more confident 
+- [[Kane Riven |Kane]]: They don’t really interact much but understands that he isn’t a bad person
