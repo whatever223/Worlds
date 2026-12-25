@@ -1,0 +1,1 @@
+The Crimson Hollow is a school for [[Sanghara]] who are looking to learn more about their abilities and how to better master them. 

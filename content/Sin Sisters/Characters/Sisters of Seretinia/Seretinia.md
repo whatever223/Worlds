@@ -1,0 +1,2 @@
+
+Seretinia is an ancient entity and the twin of [[Dyzorda]], embodying peace and harmony. After they were sealed away by Dyzorda, they were still able to send their power to the world and influence others, resulting in the creation of [[Sin Sisters/Characters/Sisters of Seretinia/Overview|The Sisters of Seretinia]], a cult of women dedicated to protecting the world from Dyzorda’s influence. While it is unclear whether Seretinia approves of the cult’s more morally dubious actions to keep Dyzorda sealed, they still lend them their power.

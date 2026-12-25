@@ -1,0 +1,1 @@
+Crimsia is the Crown City of the [[Sanghara]]. It is ruled by queen [[Ivoria]]. 

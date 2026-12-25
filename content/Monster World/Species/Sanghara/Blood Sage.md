@@ -1,0 +1,1 @@
+A Blood Sage is a title given to a [[Sanghara]] who has been granted the right to teach 
