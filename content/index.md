@@ -14,4 +14,5 @@ This is a collection of all my different worldbuilding and story ideas I've made
 * [[Cyberhunters]]
 * [[The Succubus and The Ace]]
 * [[Unnamed World]]
+* [[Other Ideas]]
 
